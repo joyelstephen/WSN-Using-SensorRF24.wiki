@@ -18,9 +18,7 @@ All requests sent in to the API require to specify the following values as part 
 **Response Codes**
 Below is a list of the standard response codes returned from the WSN API:
 
-**200 Ok**  
-
-The request has succeeded.
+**200 Ok**: The request has succeeded.
 
 **400 Bad Request**: The request could not be understood by the server due to malformed syntax.
 
@@ -29,4 +27,11 @@ The request has succeeded.
 **404 Not Found**: The server has not found anything matching the Request-URI.
 
 The format of error message is as follows (where XXX represents the error code):
+
+`{
+	"status": XXX,
+	"status_message": "<massage>",
+	"data": null
+}
+`
 
