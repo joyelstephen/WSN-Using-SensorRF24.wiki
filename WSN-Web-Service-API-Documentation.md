@@ -7,6 +7,7 @@ All the codes of the API are found in the folder wsn-api. If this folder is stor
 **Verbs used**
 
 Accessing data via the API is a read-only process, therefore the standard HTTP GET request should be used. 
+
 **Authentication Parameters**
 All requests sent in to the API require to specify the following values as part of the request, otherwise a 401, Unauthorized will be returned.
 
@@ -21,17 +22,11 @@ Below is a list of the standard response codes returned from the WSN API:
 
 The request has succeeded.
 
-**400 Bad Request**
+**400 Bad Request**: The request could not be understood by the server due to malformed syntax.
 
-The request could not be understood by the server due to malformed syntax.
+**401 Unauthorized**: Authorization has been refused for the credentials provided.
 
-**401 Unauthorized**
-
-Authorization has been refused for the credentials provided.
-
-**404 Not Found**
-
-The server has not found anything matching the Request-URI.
+**404 Not Found**: The server has not found anything matching the Request-URI.
 
 The format of error message is as follows (where XXX represents the error code):
 
