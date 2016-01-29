@@ -1,0 +1,26 @@
+## Introduction
+The Wireless Sensor Networks (WSN) API is used to provide data collected by wireless sensor networks. This document describes the WSN API and its usage. Access to the API requires an account and an API key. In every request the users email address, password and the API key will be sent together with the request. All responses are provided in a standard JSON format.
+
+All the codes of the API are found in the folder wsn-api. If this folder is stored in the root directory of the host, the uri for the API will be: _domain-name/wsn-api/v1/{call}._
+
+## Connecting to WSN API
+**Verbs used**
+Accessing data via the API is a read-only process, therefore the standard HTTP GET request should be used. 
+**Authentication Parameters**
+All requests sent in to the API require to specify the following values as part of the request, otherwise a 401, Unauthorized will be returned.
+1. User email - the account email address
+1. Password - the password used to log into the specified account
+1. API Key – provided by WSN-API
+**Response Codes**
+Below is a list of the standard response codes returned from the WSN API:
+**200 Ok**  
+The request has succeeded.
+**400 Bad Request**
+The request could not be understood by the server due to malformed syntax.
+**401 Unauthorized**
+Authorization has been refused for the credentials provided.
+**404 Not Found**
+The server has not found anything matching the Request-URI.
+
+The format of error message is as follows (where XXX represents the error code):
+
