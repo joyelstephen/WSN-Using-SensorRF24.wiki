@@ -31,11 +31,13 @@ The format of error message is as follows (where XXX represents the error code):
 `
 {
 
-	"status": XXX,
+    {
+        "status": XXX,
 
 	"status_message": "<massage>",
 
 	"data": null
+    }
 
 }
 
