@@ -28,7 +28,8 @@ Below is a list of the standard response codes returned from the WSN API:
 
 The format of error message is as follows (where XXX represents the error code):
 
-`{
+`
+{
 
 	"status": XXX,
 
@@ -37,5 +38,6 @@ The format of error message is as follows (where XXX represents the error code):
 	"data": null
 
 }
+
 `
 
