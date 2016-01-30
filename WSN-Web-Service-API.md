@@ -129,6 +129,57 @@ Example:
     }
 
 `
+### 2. Nodes
+**2.1 List All Nodes**
+
+Gets list of nodes
+
+**GET**: /wsn-api/v1/nodes
+ 
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+Only the authentication parameters are required.
+
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}`
+
+**Success**
+`
+
+    {
+          "status": 200,
+          "status_message": "Ok",
+          "data":
+              [
+          	{
+           	     	"node_name": "[value]"
+          	},
+          	{
+            		"node_name": "[value]"
+          	},
+          	...
+            ]
+    }
+
+`
+
+**2.2 Get Specific Node**
+
+This will get the specified node.
+
+**GET**: /wsn-api/v1/nodes 
+
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+In addition to the authentication parameters the following parameter is required. 
+
+[Image: oneNode.JPG]
+
 
 
 
