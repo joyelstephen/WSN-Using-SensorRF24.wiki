@@ -77,15 +77,15 @@ Example:
 
           "data":[
 
-          	{
+          	     {
            	     	"mesh_name": "[value]"
-          	},
+          	     },
 
-          	{
+          	     {
             		"mesh_name": "[value]"
-          	},
+          	     },
 
-          	...
+          	     ...
 
           ]
     }
