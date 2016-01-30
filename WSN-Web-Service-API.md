@@ -45,7 +45,7 @@ The format of error message is as follows (where XXX represents the error code):
 ## API conventions
 Throughout this documentation, the following conventions are in use:
 * _**{v}**_: Indicates that this text should be replaced by correct data.
-* _**<values>**_:  Indicates an output value
+* _**[values]**_:  Indicates an output value
 * _**…**_: Indicates that a portion of the response has been omitted for brevity and clarity’s sake.
 
 
