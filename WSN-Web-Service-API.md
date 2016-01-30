@@ -53,7 +53,7 @@ Gets list of meshes
 
 **GET**: /wsn-api/v1/meshes
 
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -61,7 +61,7 @@ Only the authentication parameters are required.
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}`
 
 **Success**
 
@@ -91,7 +91,7 @@ This will get the specified mesh.
 
 **GET**: /wsn-api/v1/meshes
 
-**HOS**T: http://turing.une.edu.au/~jsthp32 
+**HOS**T: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -101,7 +101,7 @@ In addition to the authentication parameters the following parameter is required
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}&mesh_name={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}&mesh_name={v}`
 
 **Success**
 
@@ -136,7 +136,7 @@ Gets list of nodes
 
 **GET**: /wsn-api/v1/nodes
  
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -144,7 +144,7 @@ Only the authentication parameters are required.
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}`
 
 **Success**
 `
@@ -172,7 +172,7 @@ This will get the specified node.
 
 **GET**: /wsn-api/v1/nodes 
 
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -182,7 +182,7 @@ In addition to the authentication parameters the following parameter is required
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}&node_name={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}&node_name={v}`
 
 **Success**
 
@@ -220,7 +220,7 @@ Gets list of reading types available in the api.
 
 **GET**: /wsn-api/v1/readings 
 
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -228,7 +228,7 @@ Only the authentication parameters are required.
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}`
 
 **Success**
 
@@ -257,7 +257,7 @@ This will get readings of a specified type.
 
 **GET**: /wsn-api/v1/readings
  
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter** 
 
@@ -267,7 +267,7 @@ In addition to the authentication parameters the following parameter is required
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}`
 
 **Success**
 
@@ -302,7 +302,7 @@ This will get readings of a specified type by location.
 
 **GET**: /wsn-api/v1/readings 
 
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -312,7 +312,7 @@ In addition to the authentication parameters the following parameter is required
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}& location={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}& location={v}`
 
 **Success**
 
@@ -347,7 +347,7 @@ This will get readings of a specified type by for a given period of time.
 
 **GET**: /wsn-api/v1/readings
  
-**HOST**: http://turing.une.edu.au/~jsthp32 
+**HOST**: http://turing.une.edu.au/~jsteph32 
 
 **Parameter**
 
@@ -357,7 +357,7 @@ In addition to the authentication parameters the following parameter is required
 
 Example: 
 
-`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}&from={v}&to={v}`
+`http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}&from={v}&to={v}`
 
 **Success**
 
@@ -385,5 +385,4 @@ Example:
     }
 
 `
-
 
