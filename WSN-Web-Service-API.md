@@ -68,9 +68,9 @@ Example:
 `
 
      {
-          "status": 200,
-          "status_message": "Ok",
-          "data":
+        "status": 200,
+        "status_message": "Ok",
+        "data":
            [
           	     {
            	     	"mesh_name": "[value]"
@@ -108,9 +108,9 @@ Example:
 `
 
     {
-	"status": 200,
-	"status_message": "Ok",
-	"data": 
+     "status": 200,
+     "status_message": "Ok",
+     "data": 
         {
     	    "id": "[value]",
             "mesh_addrss": "[value]",
@@ -189,9 +189,9 @@ Example:
 `
 
     {
-	"status": 200,
-	"status_message": "Ok",
-	"data": 
+     "status": 200,
+     "status_message": "Ok",
+     "data": 
         {
             "node_id": "[value]",
             "node_name": "[value]",
@@ -235,9 +235,9 @@ Example:
 `
 
     {
-          "status": 200,
-          "status_message": "Ok",
-          "data":
+     "status": 200,
+     "status_message": "Ok",
+     "data":
               [
           	{
            	     	"type": "[value]"
