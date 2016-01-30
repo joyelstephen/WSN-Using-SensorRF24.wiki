@@ -265,4 +265,125 @@ In addition to the authentication parameters the following parameter is required
 
 [Image type.JPG]
 
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}`
+
+**Success**
+
+`
+
+    {
+     "status": 200,
+     "status_message": "Ok",
+     "data": 
+        [
+           {
+    	        "sensore_id": "[value]",
+            	"mesh_name": "[value]",
+            	"time": "[value]",
+               	"reading": "[value]"      
+	   },
+           {
+    	        "sensore_id": "[value]",
+            	"mesh_name": "[value]",
+            	"time": "[value]",
+               	"reading": "[value]"      
+	   },
+	   ...
+	]
+    }
+
+`
+
+**3.3 Get Readings by Location**
+
+This will get readings of a specified type by location.
+
+**GET**: /wsn-api/v1/readings 
+
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+In addition to the authentication parameters the following parameter is required.
+
+[Image: byLocation.JPG]
+
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}& location={v}`
+
+**Success**
+
+`
+
+    {
+     "status": 200,
+     "status_message": "Ok",
+     "data": 
+        [
+           {
+    		"sensore_id": "[value]",
+            	"mesh_name": "[value]",
+            	"time": "[value]",
+               	"reading": "[value]"      
+	   },
+           {
+    		"sensore_id": "[value]",
+            	"mesh_name": "[value]",
+            	"time": "[value]",
+               	"reading": "[value]"      
+	   },
+	   ...
+       ]
+    }
+
+`
+
+**3.4 Get Readings by Time**
+
+This will get readings of a specified type by for a given period of time.
+
+**GET**: /wsn-api/v1/readings
+ 
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+In addition to the authentication parameters the following parameter is required.
+
+[Image: byTime.JPG]
+
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}&from={v}&to={v}`
+
+**Success**
+
+`
+
+    {
+     "status": 200,
+     "status_message": "Ok",
+     "data": 
+        [
+            {
+    		"sensore_id": "[value]",
+            	"mesh_name": "[value]",
+            	"time": "[value]",
+               	"reading": "[value]"      
+	    },
+            {
+    		"sensore_id": "[value]",
+            	"mesh_name": "[value]",
+            	"time": "[value]",
+               	"reading": "[value]"      
+	    },
+	    ...
+        ]
+    }
+
+`
+
 
