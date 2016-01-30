@@ -193,26 +193,25 @@ Example:
 	"status_message": "Ok",
 	"data": 
         {
-    		"node_id": "[value]",
-            		"node_name": "[value]",
-            		"sensores":
-               		      [
-                    	           {
-                     		 "sensor_id": "[value]",
-                     		 "ip_address": "[value]",
-                     		 "reading_type": "[value]"
-                    	           },
-		           {
-                     		 " sensor _id": "[value]",
-                     		 "ip_address": "[value]",
-                     		 "reading_type": "[value]"
-                    	           },
-                    	           ...
-                		    ]
-	        }
+            "node_id": "[value]",
+            "node_name": "[value]",
+            "sensores":
+             [
+                  {
+                      "sensor_id": "[value]",
+                      "ip_address": "[value]",
+                      "reading_type": "[value]"
+                  },
+                  {
+                      "sensor_id": "[value]",
+                      "ip_address": "[value]",
+                      "reading_type": "[value]"
+                  },
+                  ...
+             ]
+        }
     }
 
 `
-
 
 
