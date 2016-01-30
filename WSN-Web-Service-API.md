@@ -27,7 +27,6 @@ Below is a list of the standard response codes returned from the WSN API:
 * **404 Not Found**: The server has not found anything matching the Request-URI.
 
 The format of error message is as follows (where XXX represents the error code):
-
 `
 
     {
@@ -64,7 +63,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}`
 
 **Success**
-
 `
 
      {
