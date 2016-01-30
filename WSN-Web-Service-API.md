@@ -213,5 +213,56 @@ Example:
     }
 
 `
+### 3. Readings
+**3.1 List All Readings Types**
+
+Gets list of reading types available in the api.
+
+**GET**: /wsn-api/v1/readings 
+
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+Only the authentication parameters are required.
+
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/readings/?email={v}&password={v}&key={v}`
+
+**Success**
+
+`
+
+    {
+          "status": 200,
+          "status_message": "Ok",
+          "data":
+              [
+          	{
+           	     	"type": "[value]"
+          	},
+          	{
+            		"type": "[value]"
+          	},
+          	...
+            ]
+    }
+
+`
+
+**3.2 Get Readings of Specific Type**
+
+This will get readings of a specified type.
+
+**GET**: /wsn-api/v1/readings
+ 
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter** 
+
+In addition to the authentication parameters the following parameter is required.
+
+[Image type.JPG]
 
 
