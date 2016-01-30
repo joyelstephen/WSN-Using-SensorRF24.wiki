@@ -112,19 +112,19 @@ Example:
 	"status_message": "Ok",
 	"data": 
         {
-    		"id": "[value]",
-                "mesh_addrss": "[value]",
-            	"mesh_name": "[value]",
-            	"nodes":
-               	   [
-                       {
-                     	"node_name": "[value]"
-                       },
-		       {
-                     	" node _name": "[value]"
-                       },
-                       ...
-                   ]
+    	    "id": "[value]",
+            "mesh_addrss": "[value]",
+            "mesh_name": "[value]",
+            "nodes":
+              [
+                  {
+                   "node_name": "[value]"
+                  },
+		  {
+                   "node _name": "[value]"
+                  },
+                  ...
+              ]
         }
     }
 
