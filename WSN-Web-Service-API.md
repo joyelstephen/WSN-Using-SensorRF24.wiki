@@ -97,9 +97,7 @@ This will get the specified mesh.
 
 In addition to the authentication parameters the following parameter is required.
 
-**Field	        Type	   Description**
-***
-mesh_name	String	   Name of mesh
+
 
 
 
