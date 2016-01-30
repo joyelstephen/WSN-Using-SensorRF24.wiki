@@ -263,7 +263,7 @@ This will get readings of a specified type.
 
 In addition to the authentication parameters the following parameter is required.
 
-[Image type.JPG]
+[Image byType.JPG]
 
 Example: 
 
