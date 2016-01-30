@@ -102,7 +102,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}&mesh_name={v}`
 
 **Success**
-
 `
 
     {
@@ -183,7 +182,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}&node_name={v}`
 
 **Success**
-
 `
 
     {
@@ -229,7 +227,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}`
 
 **Success**
-
 `
 
     {
@@ -268,7 +265,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}`
 
 **Success**
-
 `
 
     {
@@ -313,7 +309,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}& location={v}`
 
 **Success**
-
 `
 
     {
@@ -358,7 +353,6 @@ Example:
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}&from={v}&to={v}`
 
 **Success**
-
 `
 
     {
