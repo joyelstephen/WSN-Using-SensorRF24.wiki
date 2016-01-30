@@ -303,7 +303,6 @@ This will get readings of a specified type by location.
 In addition to the authentication parameters the following parameter is required.
 
 [Image: byLocation.JPG]
-![](WNS-Using-SensorRF24/wsn-api/images/tableByLocation.JPG)
 
 Example: 
 
