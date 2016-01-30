@@ -46,8 +46,8 @@ Throughout this documentation, the following conventions are in use:
 
 ## WSN API Calls
 The following calls can be used to access data using the API. 
-### Meshes
-List All Meshes
+### 1. Meshes
+**1.1 List All Meshes**
 
 Gets list of meshes
 
@@ -84,6 +84,22 @@ Example:
 
 
 `
+
+**1.2 Get Specific Mesh**
+
+This will get the specified mesh.
+
+**GET**: /wsn-api/v1/meshes
+
+**HOS**T: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+In addition to the authentication parameters the following parameter is required.
+
+**Field	        Type	   Description**
+***
+mesh_name	String	   Name of mesh
 
 
 
