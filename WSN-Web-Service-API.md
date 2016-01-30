@@ -3,6 +3,8 @@ The Wireless Sensor Networks (WSN) API is used to provide data collected by wire
 
 All the codes of the API are found in the folder wsn-api. If this folder is stored in the root directory of the host, the uri for the API will be: _domain-name/wsn-api/v1/{call}._
 
+To download the WSN API Documentation in PDF click [HERE](https://github.com/joyelstephen/WSN-Using-SensorRF24/blob/master/wsn-api/downloads/WSN-API_Documentation.pdf)
+
 ## Connecting to WSN API
 ### Verbs used
 
