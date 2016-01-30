@@ -150,18 +150,18 @@ Example:
 `
 
     {
-          "status": 200,
-          "status_message": "Ok",
-          "data":
-              [
-          	{
-           	     	"node_name": "[value]"
-          	},
-          	{
-            		"node_name": "[value]"
-          	},
-          	...
-            ]
+      "status": 200,
+      "status_message": "Ok",
+      "data":
+       [
+          {
+             "node_name": "[value]"
+          },
+          {
+             "node_name": "[value]"
+          },
+          ...
+       ]
     }
 
 `
