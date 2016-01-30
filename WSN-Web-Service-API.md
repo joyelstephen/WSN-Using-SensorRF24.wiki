@@ -304,6 +304,8 @@ In addition to the authentication parameters the following parameter is required
 
 [Image: byLocation.JPG]
 
+[[https://github.com/joyelstephen/WNS-Using-SensorRF24/wsn-api/images/tableByLocation.JPG|alt=octocat]]
+
 Example: 
 
 `http://turing.une.edu.au/~jsteph32/wsn-api/v1/readings/?email={v}&password={v}&key={v}&type={v}& location={v}`
@@ -377,4 +379,3 @@ Example:
     }
 
 `
-
