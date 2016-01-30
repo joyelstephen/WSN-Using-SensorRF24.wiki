@@ -106,6 +106,7 @@ Example:
 **Success**
 
 `
+
     {
 	"status": 200,
 	"status_message": "Ok",
@@ -126,6 +127,7 @@ Example:
                    ]
         }
     }
+
 `
 
 
