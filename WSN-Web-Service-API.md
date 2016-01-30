@@ -304,7 +304,7 @@ In addition to the authentication parameters the following parameter is required
 
 [Image: byLocation.JPG]
 
-[[https://github.com/joyelstephen/WNS-Using-SensorRF24/wsn-api/images/tableByLocation.JPG|alt=octocat]]
+![tableByLocation](https://github.com/joyelstephen/WNS-Using-SensorRF24/blob/master/wsn-api/images/tableByLocation.JPG)
 
 Example: 
 
