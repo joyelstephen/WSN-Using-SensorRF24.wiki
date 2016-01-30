@@ -180,6 +180,39 @@ In addition to the authentication parameters the following parameter is required
 
 [Image: oneNode.JPG]
 
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/nodes/?email={v}&password={v}&key={v}&node_name={v}`
+
+**Success**
+
+`
+
+    {
+	"status": 200,
+	"status_message": "Ok",
+	"data": 
+        {
+    		"node_id": "[value]",
+            		"node_name": "[value]",
+            		"sensores":
+               		      [
+                    	           {
+                     		 "sensor_id": "[value]",
+                     		 "ip_address": "[value]",
+                     		 "reading_type": "[value]"
+                    	           },
+		           {
+                     		 " sensor _id": "[value]",
+                     		 "ip_address": "[value]",
+                     		 "reading_type": "[value]"
+                    	           },
+                    	           ...
+                		    ]
+	        }
+    }
+
+`
 
 
 
