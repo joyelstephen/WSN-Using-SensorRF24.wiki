@@ -238,15 +238,15 @@ Example:
      "status": 200,
      "status_message": "Ok",
      "data":
-              [
-          	{
-           	     	"type": "[value]"
-          	},
-          	{
-            		"type": "[value]"
-          	},
-          	...
-            ]
+       [
+          {
+             "type": "[value]"
+          },
+          {
+             "type": "[value]"
+          },
+          ...
+       ]
     }
 
 `
