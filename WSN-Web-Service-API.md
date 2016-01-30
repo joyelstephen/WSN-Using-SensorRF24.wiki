@@ -45,7 +45,47 @@ The format of error message is as follows (where XXX represents the error code):
 ## API conventions
 Throughout this documentation, the following conventions are in use:
 * **{v}**: Indicates that this text should be replaced by correct data.
-* **[values]**:  Indicates an output value
+* **[values]**:  Indicates more output values
 * **…**: Indicates that a portion of the response has been omitted for brevity and clarity’s sake.
+
+## WSN API Calls
+The following calls can be used to access data using the API. 
+### Meshes
+List All Meshes
+
+Gets list of meshes
+
+**GET**: /wsn-api/v1/meshes
+
+**HOST**: http://turing.une.edu.au/~jsthp32 
+
+**Parameter**
+
+Only the authentication parameters are required.
+
+Example: 
+
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}`
+
+**Success**
+
+`
+{
+          "status": 200,
+          "status_message": "Ok",
+          "data":
+              [
+          	{
+           	     	"mesh_name": "[value]"
+          	},
+          	{
+            		"mesh_name": "[value]"
+          	},
+          	...
+            ]
+}
+
+`
+
 
 
