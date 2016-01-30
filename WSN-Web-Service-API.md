@@ -71,18 +71,27 @@ Example:
 
 `
 {
+
           "status": 200,
+
           "status_message": "Ok",
+
           "data":
+
               [
+
           	{
            	     	"mesh_name": "[value]"
           	},
+
           	{
             		"mesh_name": "[value]"
           	},
+
           	...
+
             ]
+
 }
 
 `
