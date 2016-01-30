@@ -41,7 +41,7 @@ The format of error message is as follows (where XXX represents the error code):
 ## API conventions
 Throughout this documentation, the following conventions are in use:
 * **{v}**: Indicates that this text should be replaced by correct data.
-* **[values]**:  Indicates more output values
+* **[values]**:  Indicates an output value.
 * **…**: Indicates that there might be more response of similar format that has been omitted for brevity and clarity’s sake.
 
 ## WSN API Calls
