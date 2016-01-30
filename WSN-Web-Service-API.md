@@ -95,7 +95,7 @@ This will get the specified mesh.
 
 In addition to the authentication parameters the following parameter is required.
 
-[Image: oneMesh.JPG]
+![tableByLocation](https://github.com/joyelstephen/WNS-Using-SensorRF24/blob/master/wsn-api/images/oneMesh.JPG)
 
 Example: 
 
@@ -175,7 +175,7 @@ This will get the specified node.
 
 In addition to the authentication parameters the following parameter is required. 
 
-[Image: oneNode.JPG]
+![tableByLocation](https://github.com/joyelstephen/WNS-Using-SensorRF24/blob/master/wsn-api/images/oneNode.JPG)
 
 Example: 
 
@@ -258,7 +258,7 @@ This will get readings of a specified type.
 
 In addition to the authentication parameters the following parameter is required.
 
-[Image byType.JPG]
+![tableByLocation](https://github.com/joyelstephen/WNS-Using-SensorRF24/blob/master/wsn-api/images/byType.JPG)
 
 Example: 
 
@@ -301,8 +301,6 @@ This will get readings of a specified type by location.
 **Parameter**
 
 In addition to the authentication parameters the following parameter is required.
-
-[Image: byLocation.JPG]
 
 ![tableByLocation](https://github.com/joyelstephen/WNS-Using-SensorRF24/blob/master/wsn-api/images/tableByLocation.JPG)
 
@@ -348,7 +346,7 @@ This will get readings of a specified type by for a given period of time.
 
 In addition to the authentication parameters the following parameter is required.
 
-[Image: byTime.JPG]
+![tableByLocation](https://github.com/joyelstephen/WNS-Using-SensorRF24/blob/master/wsn-api/images/byTime.JPG)
 
 Example: 
 
