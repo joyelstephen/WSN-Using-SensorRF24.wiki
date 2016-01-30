@@ -120,7 +120,7 @@ Example:
                   {
                    "node_name": "[value]"
                   },
-		  {
+                  {
                    "node _name": "[value]"
                   },
                   ...
