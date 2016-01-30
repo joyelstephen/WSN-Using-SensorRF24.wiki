@@ -76,9 +76,7 @@ Example:
 
           "status_message": "Ok",
 
-          "data":
-
-              [
+          "data":[
 
           	{
            	     	"mesh_name": "[value]"
@@ -90,7 +88,7 @@ Example:
 
           	...
 
-            ]
+        ]
 
 }
 
