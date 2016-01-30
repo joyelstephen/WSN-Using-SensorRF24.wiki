@@ -97,7 +97,34 @@ This will get the specified mesh.
 
 In addition to the authentication parameters the following parameter is required.
 
+[Image: oneMesh.JPG]
 
+Example: 
 
+`http://turing.une.edu.au/~jsthp32/wsn-api/v1/meshes/?email={v}&password={v}&key={v}&mesh_name={v}`
+
+**Success**
+`
+    {
+	"status": 200,
+	"status_message": "Ok",
+	"data": 
+        {
+    		"id": "[value]",
+                "mesh_addrss": "[value]",
+            	"mesh_name": "[value]",
+            	"nodes":
+               	   [
+                       {
+                     	"node_name": "[value]"
+                       },
+		       {
+                     	" node _name": "[value]"
+                       },
+                       ...
+                   ]
+        }
+    }
+`
 
 
