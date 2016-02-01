@@ -1,1 +1,1 @@
-For the purpose of convenience, both Joyel Stephen and Saif Almuqati having been working together  in this project under the same user belonging to Joyel Stephen. 
+For the purpose of convenience, both Joyel Stephen and Saif Almuqati having been working together  in this project under the same user name belonging to Joyel Stephen. 
