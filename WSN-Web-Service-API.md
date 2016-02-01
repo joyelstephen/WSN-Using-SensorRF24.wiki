@@ -212,7 +212,7 @@ Example:
 
 `
 ### 3. Readings
-**3.1 List All Readings Types**
+**3.1 List All Reading Types**
 
 Gets list of reading types available in the api.
 
@@ -250,7 +250,7 @@ Example:
 
 **3.2 Get Readings of Specific Type**
 
-This will get readings of a specified type.
+This will get readings of a specified type for all locations.
 
 **GET**: /wsn-api/v1/readings
  
@@ -292,9 +292,9 @@ Example:
 
 `
 
-**3.3 Get Readings by Location**
+**3.3 Get Readings for a Location**
 
-This will get readings of a specified type by location.
+This will get readings of a specified type for a given location.
 
 **GET**: /wsn-api/v1/readings 
 
@@ -336,7 +336,7 @@ Example:
 
 `
 
-**3.4 Get Readings by Time**
+**3.4 Get Readings for a Location by Time**
 
 This will get readings of a specified type by for a given period of time.
 
