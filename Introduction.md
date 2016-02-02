@@ -14,7 +14,7 @@
 The above figure is a high level representation of the framework we developed to store data from the Raspberry Pi (RPi) in the cloud and be exposed over REST API by End users. The highlights of the architecture are as follows: 
 
 
-## 1. Raspberry Pi (RPi) as a Local Server
+# 1. Raspberry Pi (RPi) as a Local Server
 
 
 
