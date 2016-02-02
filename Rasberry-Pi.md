@@ -1,5 +1,5 @@
  
-The Raspberry Pi (RPi) has been utilised as a dedicated Local server which would hold the readings from arduinos temporarily and upon HTTP request would update the master database on turing. 
+The Raspberry Pi (RPi) has been utilised as a dedicated Local server which would hold the readings from arduinos temporarily and upon HTTP request would update the master database on turing. The default operating system for the RPi is Linux (Raspbian) and it can also run Apache, as the web server; Postgres as a database; and PHP, for server-side scripting.The following are the installation process.
 
 
 ## Steps used in installing LAPP (LinuxApachePhpPostgres) in RPi:
