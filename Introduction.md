@@ -1,5 +1,5 @@
 
-![WSN-Figure](http://turing.une.edu.au/~jsteph32/wsn-api/images/WSN_figure.jpg)
+![WSN-Figure](https://github.com/joyelstephen/WSN-Using-SensorRF24/blob/master/wsn-api/images/WSN_figure.jpg)
 
 ### Figure 1: HIGH LEVEL ARCHITECTURE
 
