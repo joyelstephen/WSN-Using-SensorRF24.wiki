@@ -37,7 +37,7 @@ sudo service apache2 restart``
 
 
 
-3. Install PHP
+## 3. Install PHP
 
 By install the following commands, php will be installed along with PDO with the PostgreSQL drivers
 
@@ -48,7 +48,7 @@ apt-get install php5-pgsql
 service apache2 restart``
 
 
-4. Install Postgres
+## 4. Install Postgres
 
 ``
 apt-get install postgresql``
