@@ -4,7 +4,7 @@ The Raspberry Pi (RPi) has been utilised as a dedicated Local server which would
 
 # Steps used in installing LAPP (LinuxApachePhpPostgres) in RPi:
 
-## 2. Preparation
+## 1. Preparation
 The IP address of the RPi noted as 10.10.2.2 which would be useful in  order to access the server once installation is complete.
 
 Pre-reqs
@@ -22,7 +22,7 @@ sudo apt-get update
 sudo apt-get upgrade``
 
 
-## 1. install Apache
+## 2. install Apache
 Install using the following command; This will install Apache 2.4, which is the web server that responds to HTTP requests:
 
 ``
@@ -32,5 +32,35 @@ Technically, this is all we need to do to run a very basic web server from our R
  
 ``
 sudo service apache2 restart``
+
+
+
+
+
+3. Install PHP
+
+By install the following commands, php will be installed along with PDO with the PostgreSQL drivers
+
+
+``
+apt-get install php5
+apt-get install php5-pgsql
+service apache2 restart``
+
+
+4. Install Postgres
+
+``
+apt-get install postgresql``
+
+restart the postgresql service
+
+
+``
+service postgresql restart``
+
+
+
+
 
 
