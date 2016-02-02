@@ -34,6 +34,3 @@ Technically, this is all we need to do to run a very basic web server from our R
 sudo service apache2 restart``
 
 
-
-
-3. 
