@@ -22,6 +22,9 @@ sudo apt-get update
 sudo apt-get upgrade``
 
 
+
+
+
 ## 2. install Apache
 Install using the following command; This will install Apache 2.4, which is the web server that responds to HTTP requests:
 
