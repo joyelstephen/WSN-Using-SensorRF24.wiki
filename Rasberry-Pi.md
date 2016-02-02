@@ -64,6 +64,6 @@ service postgresql restart``
 
 
 
+***
 
-
-
+A Similar database installed in the Web Services will be installed in the RPi so that the data from here will be sent over HTTP request in JSON format to the master database by means of thew REST API. 
