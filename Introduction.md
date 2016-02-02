@@ -1,12 +1,5 @@
 
-
-
-
-
-
-
-
-
+![WSN-Figure](http://turing.une.edu.au/~jsteph32/wsn-api/images/WSN_figure.jpg)
 
 ### Figure 1: HIGH LEVEL ARCHITECTURE
 
@@ -24,11 +17,12 @@ In our design we have integrated the gateway node of the WSN, i.e., the RPi alon
 
 
 ## 2. WSN Web Service 
-The WSN Web Service forms the core of the system. It implements the web service's framework using REpresentational State Transfer (REST) Application Program Interface (API). These Rest API forms the interface for the both the administrator and end user to access data from the database. Thereby enables users to use the resources managed by the web service through REST request messages. Furthermore, all user’s who request API keys are allocated and managed by the administrator through WSN API portal. Through the WSN – API portal,  users are able to acquire an API key.  
+The WSN Web Service forms the core of the system. It implements the web service's framework using REpresentational State Transfer (REST) Application Program Interface (API).https://github.com/joyelstephen/WSN-Using-SensorRF24/wiki/WSN-Web-Service-API. These Rest API forms the interface for the both the administrator and end user to access data from the database. Thereby enables users to use the resources managed by the web service through REST request messages. Furthermore, all user’s who request API keys are allocated and managed by the administrator through WSN API portal. Through the WSN – API portal,  users are able to acquire an API key.  
+
 
 ## 3. WSN Client
 
-
+The design implements another portal for data consumers to view temperature readings and request API keys from WSN client portal. Users can register to the system remotely thorugh the WSN-API frontend in the cloud, which generates anAPI key for the user. Thereby users can add, modify and remove a WSN node. Furthermore, users can also request data from the cloud based on the requirements accessed through the REST API.    
 
 
 
