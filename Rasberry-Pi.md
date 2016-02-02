@@ -25,7 +25,7 @@ sudo apt-get upgrade``
 
 
 
-## 2. install Apache
+## 2. Install Apache
 Install using the following command; This will install Apache 2.4, which is the web server that responds to HTTP requests:
 
 ``
@@ -66,4 +66,4 @@ service postgresql restart``
 
 ***
 
-A Similar database installed in the Web Services will be installed in the RPi so that the data from here will be sent over HTTP request in JSON format to the master database by means of thew REST API. 
+A Similar database installed in the Web Services will be installed in the RPi so that the data from here will be sent over HTTP request in JSON format to the master database by means of RESTful API. 
