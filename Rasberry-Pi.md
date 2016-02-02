@@ -2,7 +2,7 @@
 The Raspberry Pi (RPi) has been utilised as a dedicated Local server which would hold the readings from arduinos temporarily and upon HTTP request would update the master database on turing. 
 
 
-**# Steps used in installing LAPP (LinuxApachePhpPostgres) in RPi:**
+# Steps used in installing LAPP (LinuxApachePhpPostgres) in RPi:**
 
 ## 1. Preparation
 The IP address of the RPi noted as 10.10.2.2 which would be usful in  order to access the server once installation is complete.
