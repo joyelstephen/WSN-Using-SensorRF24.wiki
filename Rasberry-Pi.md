@@ -10,7 +10,9 @@ The IP address of the RPi noted as 10.10.2.2 which would be useful in  order to 
 Pre-reqs
 •	Raspberry Pi running Raspbian OS
 •	Enabled SSH to allow a remote connection
-``sudo /boot/boot_enable_ssh.rc``
+
+``
+sudo /boot/boot_enable_ssh.rc``
 
 
 •	Start your raspberry pi, login and run the following command from the prompt:
